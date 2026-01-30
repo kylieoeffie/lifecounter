@@ -9,28 +9,28 @@ import UIKit
 
 class ViewController: UIViewController {
 
-    @IBOutlet weak var player1LifeLabel: UILabel!
-    @IBOutlet weak var player2LifeLabel: UILabel!
-    @IBOutlet weak var resultLabel: UILabel!
+    @IBOutlet weak var player1LifeLabel: UILabel?
+    @IBOutlet weak var player2LifeLabel: UILabel?
+    @IBOutlet weak var resultLabel: UILabel?
 
     var player1Life = 20
     var player2Life = 20
 
+    
     override func viewDidLoad() {
-        super.viewDidLoad()
-        updateUI()
+        super.viewDidLoad()       
     }
 
     func updateUI() {
-        player1LifeLabel.text = "\(player1Life)"
-        player2LifeLabel.text = "\(player2Life)"
+        player1LifeLabel?.text = "\(player1Life)"
+        player2LifeLabel?.text = "\(player2Life)"
 
         if player1Life <= 0 {
-            resultLabel.text = "Player 1 LOSES!"
+            resultLabel?.text = "Player 1 LOSES!"
         } else if player2Life <= 0 {
-            resultLabel.text = "Player 2 LOSES!"
+            resultLabel?.text = "Player 2 LOSES!"
         } else {
-            resultLabel.text = ""
+            resultLabel?.text = ""
         }
     }
 
