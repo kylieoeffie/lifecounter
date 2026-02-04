@@ -45,22 +45,33 @@
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2xK-fE-tgD">
+                                    <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2xK-fE-tgD">
                                         <rect key="frame" x="0.0" y="94.666666666666629" width="357" height="999.99999999999989"/>
                                         <subviews>
-                                            <stackView opaque="NO" contentMode="scaleToFill" fixedFrame="YES" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="myh-n2-o6s">
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="myh-n2-o6s">
                                                 <rect key="frame" x="0.0" y="0.0" width="357" height="1000"/>
-                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                             </stackView>
                                         </subviews>
+                                        <constraints>
+                                            <constraint firstItem="wh7-pd-fnh" firstAttribute="width" secondItem="2xK-fE-tgD" secondAttribute="width" id="1p5-vv-5vd"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="width" secondItem="2xK-fE-tgD" secondAttribute="width" id="Q5Y-91-hai"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="top" secondItem="kXo-Dk-d9b" secondAttribute="top" id="SRL-UQ-BfX"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="leading" secondItem="2xK-fE-tgD" secondAttribute="leading" id="VUo-gi-iC2"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="bottom" secondItem="kXo-Dk-d9b" secondAttribute="bottom" id="dQh-n7-gvd"/>
+                                            <constraint firstAttribute="bottom" secondItem="myh-n2-o6s" secondAttribute="bottom" constant="-1.1368683772161603e-13" id="mIu-YR-vHD"/>
+                                            <constraint firstItem="kXo-Dk-d9b" firstAttribute="width" secondItem="2xK-fE-tgD" secondAttribute="width" id="veN-kM-Vwf"/>
+                                        </constraints>
                                         <viewLayoutGuide key="contentLayoutGuide" id="wh7-pd-fnh"/>
                                         <viewLayoutGuide key="frameLayoutGuide" id="kXo-Dk-d9b"/>
                                     </scrollView>
                                 </subviews>
                                 <constraints>
                                     <constraint firstItem="2xK-fE-tgD" firstAttribute="leading" secondItem="thy-7e-2mI" secondAttribute="leading" id="4dQ-xZ-J7P"/>
+                                    <constraint firstAttribute="bottom" secondItem="2xK-fE-tgD" secondAttribute="bottom" id="UEY-aY-z3y"/>
+                                    <constraint firstItem="2xK-fE-tgD" firstAttribute="leading" secondItem="thy-7e-2mI" secondAttribute="leading" id="Zxt-4N-mec"/>
                                     <constraint firstAttribute="bottom" secondItem="2xK-fE-tgD" secondAttribute="bottom" id="cGO-aF-RUN"/>
                                     <constraint firstAttribute="trailing" secondItem="2xK-fE-tgD" secondAttribute="trailing" id="pwc-wV-dG3"/>
+                                    <constraint firstAttribute="trailing" secondItem="2xK-fE-tgD" secondAttribute="trailing" id="pzq-gs-EUx"/>
                                 </constraints>
                             </stackView>
                         </subviews>
