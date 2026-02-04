@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
@@ -16,7 +16,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="thy-7e-2mI">
-                                <rect key="frame" x="20" y="98" width="357" height="1094.6666666666667"/>
+                                <rect key="frame" x="20" y="118" width="357" height="666"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="bLA-VK-JGS">
                                         <rect key="frame" x="0.0" y="0.0" width="357" height="34.333333333333336"/>
@@ -40,48 +40,41 @@
                                         </subviews>
                                     </stackView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Click player to edit name!" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lN2-lR-9mS">
-                                        <rect key="frame" x="0.0" y="54.33333333333335" width="357" height="20.333333333333336"/>
+                                        <rect key="frame" x="0.0" y="54.333333333333336" width="357" height="19.666666666666664"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2xK-fE-tgD">
-                                        <rect key="frame" x="0.0" y="94.666666666666629" width="357" height="999.99999999999989"/>
+                                    <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Gn1-q2-HPz">
+                                        <rect key="frame" x="0.0" y="94" width="357" height="572"/>
                                         <subviews>
-                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="myh-n2-o6s">
+                                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="myh-n2-o6s">
                                                 <rect key="frame" x="0.0" y="0.0" width="357" height="1000"/>
                                             </stackView>
                                         </subviews>
                                         <constraints>
-                                            <constraint firstItem="wh7-pd-fnh" firstAttribute="width" secondItem="2xK-fE-tgD" secondAttribute="width" id="1p5-vv-5vd"/>
-                                            <constraint firstItem="myh-n2-o6s" firstAttribute="width" secondItem="2xK-fE-tgD" secondAttribute="width" id="Q5Y-91-hai"/>
-                                            <constraint firstItem="myh-n2-o6s" firstAttribute="top" secondItem="kXo-Dk-d9b" secondAttribute="top" id="SRL-UQ-BfX"/>
-                                            <constraint firstItem="myh-n2-o6s" firstAttribute="leading" secondItem="2xK-fE-tgD" secondAttribute="leading" id="VUo-gi-iC2"/>
-                                            <constraint firstItem="myh-n2-o6s" firstAttribute="bottom" secondItem="kXo-Dk-d9b" secondAttribute="bottom" id="dQh-n7-gvd"/>
-                                            <constraint firstAttribute="bottom" secondItem="myh-n2-o6s" secondAttribute="bottom" constant="-1.1368683772161603e-13" id="mIu-YR-vHD"/>
-                                            <constraint firstItem="kXo-Dk-d9b" firstAttribute="width" secondItem="2xK-fE-tgD" secondAttribute="width" id="veN-kM-Vwf"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="leading" secondItem="KIZ-wy-0In" secondAttribute="leading" id="COg-1O-drU"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="trailing" secondItem="KIZ-wy-0In" secondAttribute="trailing" id="HnC-cG-bFM"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="width" secondItem="M8b-cv-ZoA" secondAttribute="width" id="ab2-X5-66g"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="bottom" secondItem="KIZ-wy-0In" secondAttribute="bottom" id="iiZ-yD-hOq"/>
+                                            <constraint firstItem="myh-n2-o6s" firstAttribute="top" secondItem="KIZ-wy-0In" secondAttribute="top" id="vuC-Em-7At"/>
                                         </constraints>
-                                        <viewLayoutGuide key="contentLayoutGuide" id="wh7-pd-fnh"/>
-                                        <viewLayoutGuide key="frameLayoutGuide" id="kXo-Dk-d9b"/>
+                                        <viewLayoutGuide key="contentLayoutGuide" id="KIZ-wy-0In"/>
+                                        <viewLayoutGuide key="frameLayoutGuide" id="M8b-cv-ZoA"/>
                                     </scrollView>
                                 </subviews>
-                                <constraints>
-                                    <constraint firstItem="2xK-fE-tgD" firstAttribute="leading" secondItem="thy-7e-2mI" secondAttribute="leading" id="4dQ-xZ-J7P"/>
-                                    <constraint firstAttribute="bottom" secondItem="2xK-fE-tgD" secondAttribute="bottom" id="UEY-aY-z3y"/>
-                                    <constraint firstItem="2xK-fE-tgD" firstAttribute="leading" secondItem="thy-7e-2mI" secondAttribute="leading" id="Zxt-4N-mec"/>
-                                    <constraint firstAttribute="bottom" secondItem="2xK-fE-tgD" secondAttribute="bottom" id="cGO-aF-RUN"/>
-                                    <constraint firstAttribute="trailing" secondItem="2xK-fE-tgD" secondAttribute="trailing" id="pwc-wV-dG3"/>
-                                    <constraint firstAttribute="trailing" secondItem="2xK-fE-tgD" secondAttribute="trailing" id="pzq-gs-EUx"/>
-                                </constraints>
                             </stackView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" red="0.9521484375" green="0.9560546875" blue="0.9521484375" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                         <constraints>
                             <constraint firstAttribute="trailing" secondItem="thy-7e-2mI" secondAttribute="trailing" constant="16" id="CnI-Vd-N6e"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Gn1-q2-HPz" secondAttribute="trailing" constant="16" id="HRe-0D-pFv"/>
                             <constraint firstItem="thy-7e-2mI" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="J8J-yu-egz"/>
-                            <constraint firstAttribute="bottom" secondItem="thy-7e-2mI" secondAttribute="bottom" constant="-340.66666666666674" id="VXj-qp-Q3a"/>
-                            <constraint firstItem="thy-7e-2mI" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" constant="-20" id="rJl-V7-L9v"/>
+                            <constraint firstItem="Gn1-q2-HPz" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="aNK-9c-fCx"/>
+                            <constraint firstItem="Gn1-q2-HPz" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="94" id="khb-He-8zu"/>
+                            <constraint firstItem="Gn1-q2-HPz" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="qTR-2t-bK8"/>
+                            <constraint firstItem="thy-7e-2mI" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" id="rJl-V7-L9v"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="YS0-vi-jeq"/>

@@ -27,7 +27,7 @@ final class ViewController: UIViewController, UITextFieldDelegate {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        guard let playersStack else {
+        guard playersStack != nil else {
             fatalError("playersStack outlet is not connected")
         }
 
